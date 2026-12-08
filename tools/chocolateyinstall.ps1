@@ -8,11 +8,11 @@ $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $arch = $env:PROCESSOR_ARCHITEW6432
 if (-not $arch) { $arch = $env:PROCESSOR_ARCHITECTURE }
 if ($arch -eq 'ARM64') {
-  $url = 'https://github.com/efij/AgentDFIR/releases/download/v5.5.0/agentdfir-v5.5.0-windows-arm64.zip'
-  $sha = 'c15f8f1451829ee84c7a3996b0ee0e880d966ce60188b08c41055bd262fb76d5'
+  $url = 'https://github.com/efij/AgentDFIR/releases/download/v5.8.0/agentdfir-v5.8.0-windows-arm64.zip'
+  $sha = '216bc6feb9d784a0c59b402b398f3542a7994f1aaa59d3651b77aa35bff8c23a'
 } else {
-  $url = 'https://github.com/efij/AgentDFIR/releases/download/v5.5.0/agentdfir-v5.5.0-windows-amd64.zip'
-  $sha = '5a60ddebb9227ff44bffecbc0de492641c1cbeca1d4fcfb64f4d329fa4b39f72'
+  $url = 'https://github.com/efij/AgentDFIR/releases/download/v5.8.0/agentdfir-v5.8.0-windows-amd64.zip'
+  $sha = '29887d0555bce6145e3d94ea50629951e093f97ff6d9a57071aab2c3d8284514'
 }
 
 $packageArgs = @{
